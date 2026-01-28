@@ -1,15 +1,1 @@
-{
-  "name": "node-server",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.9.0"
-  }
-}
+{"name": "@iflow-mcp/msalemor-node-server", "version": "0.1.0", "description": "An MCP server providing table schema and calculation tools", "module": "index.ts", "type": "module", "bin": {"iflow-mcp-msalemor-node-server": "./build/index.js"}, "scripts": {"build": "tsc", "start": "node build/index.js"}, "devDependencies": {"@types/bun": "latest", "@types/node": "^20.0.0", "typescript": "^5.0.0"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.9.0", "zod": "^3.22.0", "zod-to-json-schema": "^3.22.0"}, "files": ["build", "package.json", "README.md"]}

@@ -1,5 +1,9 @@
 import { appendFileSync } from 'fs';
-import { join } from 'path/posix';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 
 type LogLevel = 'DEBUG' | 'INFO' | 'WARN' | 'ERROR' | 'FATAL';
 
@@ -19,7 +23,7 @@ const log = (
     meta?: Record<string, unknown>,
 ) => {
     appendFileSync(
-        join(import.meta.dir, '../server.log'),
+        join(__dirname, 'server.log'),
         formatMessage(level, message, meta),
     );
 };
